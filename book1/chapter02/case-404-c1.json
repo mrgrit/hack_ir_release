@@ -1,0 +1,64 @@
+{
+  "_index": "xoc-events-2026.11.17",
+  "_id": "ed742bd97c98dbefd5f38c32fc0336e5cdcf5ccb070d08159f003c3d6004d06e",
+  "_version": 1,
+  "_score": null,
+  "_source": {
+    "correlation": {
+      "transaction_id": "avwdnS_TEcKDpzSE_yayZAAAAIs"
+    },
+    "event": {
+      "action": "http-request",
+      "category": "web",
+      "outcome": "failure",
+      "severity": 0,
+      "type": "access"
+    },
+    "event_id": "ed742bd97c98dbefd5f38c32fc0336e5cdcf5ccb070d08159f003c3d6004d06e",
+    "evidence": {
+      "ref": "xoc-evidence:3cd652dd3977938d30461adf1bd8af68af89a128d00327e9ca233b2a7bf14075",
+      "sha256": "dbe05093b151b4014d6e819f2b8364b9c8476cae2f9a4166e214f726150cf9a4"
+    },
+    "http": {
+      "bytes": 236,
+      "method": "GET",
+      "status_code": 404
+    },
+    "network": {
+      "source": {
+        "ip": "211.170.162.139"
+      }
+    },
+    "observed_at": "2026-11-17T09:25:49.472548Z",
+    "producer": "apache-access",
+    "range_id": "rc-core",
+    "schema_version": "xoc.event/0.2.0",
+    "source_id": "web-access",
+    "tenant_id": "inst-dev",
+    "time_basis": "source",
+    "timestamp": "2026-11-17T09:25:49Z",
+    "wazuh": {
+      "confirmed_at": "2026-11-17T09:25:54.751754Z",
+      "rule_id": "110007"
+    }
+  },
+  "fields": {
+    "observed_at": [
+      "2026-11-17T09:25:49.472Z"
+    ],
+    "wazuh.confirmed_at": [
+      "2026-11-17T09:25:54.751Z"
+    ],
+    "timestamp": [
+      "2026-11-17T09:25:49.000Z"
+    ]
+  },
+  "highlight": {
+    "event_id": [
+      "@opensearch-dashboards-highlighted-field@ed742bd97c98dbefd5f38c32fc0336e5cdcf5ccb070d08159f003c3d6004d06e@/opensearch-dashboards-highlighted-field@"
+    ]
+  },
+  "sort": [
+    1794907549000
+  ]
+}

@@ -1,0 +1,4 @@
+sudo chown ccc:ccc *
+ls -l
+sha256sum * > SHA256SUMS
+sha256sum -c SHA256SUMS

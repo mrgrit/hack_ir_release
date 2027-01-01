@@ -1,0 +1,3 @@
+ls -ld ~/book03-evidence
+mkdir -p ~/book03-evidence
+ls -l ~/book03-evidence

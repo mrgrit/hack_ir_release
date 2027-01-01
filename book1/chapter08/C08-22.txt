@@ -1,0 +1,3 @@
+cd ~
+rm -rf ~/book08
+ls -d ~/book08

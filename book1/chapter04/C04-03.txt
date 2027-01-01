@@ -1,0 +1,2 @@
+grep -E 'logall_json|log_alert_level|rule_dir' \
+  /var/ossec/etc/ossec.conf

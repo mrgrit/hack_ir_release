@@ -1,0 +1,2 @@
+grep -B2 -A8 'id="31151"' \
+  /var/ossec/ruleset/rules/0245-web_rules.xml

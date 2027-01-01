@@ -1,0 +1,5 @@
+gobuster dir -u https://dvwa.xoc.range \
+  -w /usr/share/dirb/wordlists/common.txt \
+  -a "Mozilla/5.0 book06" -t 10 -q -b 404 \
+  -o gob.txt
+date -u +%FT%TZ

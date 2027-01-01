@@ -1,0 +1,4 @@
+sudo xoc siem evidence --ref "$evidence_ref" \
+  > ~/book03-evidence/http404.json
+echo $?
+ls -l ~/book03-evidence/http404.json

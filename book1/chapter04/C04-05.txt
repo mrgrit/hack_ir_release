@@ -1,0 +1,2 @@
+sudo docker exec -it --user www-data \
+  xoc-core-security-path-web-1 /bin/bash

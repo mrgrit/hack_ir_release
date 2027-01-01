@@ -1,0 +1,3 @@
+sudo useradd -m -s /bin/bash book08
+sudo usermod -aG sudo book08
+id book08

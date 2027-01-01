@@ -1,0 +1,4 @@
+Get-Item .\http404.log
+$fileHash = Get-FileHash -Algorithm SHA256 .\http404.log
+$fileHash.Hash
+$fileHash.Hash -eq $evidence.sha256

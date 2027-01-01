@@ -1,0 +1,2 @@
+grep -F -- "book02-normal=1" \
+  /var/log/apache2/access.log

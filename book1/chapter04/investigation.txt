@@ -1,0 +1,14 @@
+4장 조사 기록
+
+수집 상태(web-access / wazuh-native / wazuh / native-indexer):
+logall_json / log_alert_level:
+적용 전 요청 시각 / 시간대 / xoc_id / 규칙 / 수준:
+아카이브 확인(full_log·decoder·location):
+분석 시험(4개 파일의 디코더·필드·규칙):
+구문 검사 결과:
+규칙 적용 시각 / 시작 완료:
+적용 후 요청 시각 / xoc_id / 규칙 / 수준:
+원상복구 시각 / 시작 완료:
+복구 후 요청 시각 / xoc_id / 규칙 / 수준:
+조회 색인 / 기간 / DQL / 필터:
+오류와 확인한 원인:

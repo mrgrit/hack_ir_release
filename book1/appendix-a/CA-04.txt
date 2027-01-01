@@ -1,0 +1,2 @@
+ls /etc/netplan/
+sudo cat /etc/netplan/00-installer-config.yaml

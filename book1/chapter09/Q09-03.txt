@@ -1,0 +1,3 @@
+agent.name: "office-pc01" and
+(rule.id: 2832 or
+ syscheck.path: "/var/spool/cron/crontabs/student")

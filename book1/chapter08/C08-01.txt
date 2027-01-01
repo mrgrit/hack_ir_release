@@ -1,0 +1,3 @@
+mkdir -p ~/book08
+cd ~/book08
+date -u +%FT%TZ

@@ -1,0 +1,5 @@
+cd ~/book05
+S=$(awk '$6=="PHPSESSID"{print $7}' jar)
+echo $S
+printf "%s\n" 123456 admin qwerty letmein \
+  password abc123 > ~/book06/pw.txt

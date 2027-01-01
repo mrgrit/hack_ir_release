@@ -1,0 +1,3 @@
+systemctl is-active xocrange-core xocrange-collector
+systemctl is-active xocrange-osquery sysmon auditd
+sudo xoc siem status

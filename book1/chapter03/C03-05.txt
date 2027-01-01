@@ -1,0 +1,2 @@
+scp ccc@192.168.16.51:book03-evidence/http404.json .
+Get-Item .\http404.json

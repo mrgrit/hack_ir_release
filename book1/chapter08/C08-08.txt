@@ -1,0 +1,3 @@
+sudo docker logs -t --since 30m \
+  xoc-core-security-path-ingress-1 2>&1 \
+  | grep office_ssh | tail -n 5

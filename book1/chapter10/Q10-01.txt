@@ -1,0 +1,2 @@
+producer: "nftables" and
+network.source.ip: "10.20.70.21"

@@ -1,0 +1,5 @@
+for m in GET HEAD OPTIONS TRACE PUT DELETE PROPFIND
+do
+  curl -s -X $m -o /dev/null -w "$m %{http_code}\n" \
+    https://dvwa.xoc.range/login.php
+done

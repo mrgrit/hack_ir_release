@@ -1,0 +1,4 @@
+curl -s -A "sqlmap/1.10.4#stable" -o /dev/null \
+  -w "%{http_code}\n" https://dvwa.xoc.range/login.php
+curl -s -A "Nikto" -o /dev/null \
+  -w "%{http_code}\n" https://dvwa.xoc.range/login.php

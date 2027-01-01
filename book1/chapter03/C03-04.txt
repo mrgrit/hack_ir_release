@@ -1,0 +1,4 @@
+$casePath = "$env:USERPROFILE\Documents\xoc-book\chapter03"
+New-Item -ItemType Directory -Force -Path $casePath
+Set-Location $casePath
+Get-ChildItem

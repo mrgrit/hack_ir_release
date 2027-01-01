@@ -1,0 +1,2 @@
+grep -F "$request_id" \
+  /var/ossec/logs/archives/archives.json

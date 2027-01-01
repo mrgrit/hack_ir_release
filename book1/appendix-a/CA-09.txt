@@ -1,0 +1,1 @@
+curl --max-time 15 -I https://dvwa.xoc.range/

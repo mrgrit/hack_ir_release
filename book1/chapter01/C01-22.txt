@@ -1,0 +1,4 @@
+grep Components /etc/apt/sources.list.d/ubuntu.sources
+sudo apt-get update
+sudo apt-get install curl nmap sqlmap hydra \
+  gobuster dirb nikto netcat-openbsd jq

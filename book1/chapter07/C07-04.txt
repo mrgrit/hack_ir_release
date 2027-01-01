@@ -1,0 +1,3 @@
+grep -F -- "av6-nbfAXLo0cjshEk4KyAAAAE0" \
+  /var/log/apache2/error.log \
+  | grep -o '\[id "[0-9]*"\] \[msg "[^"]*"\|\[data "[^"]*"'

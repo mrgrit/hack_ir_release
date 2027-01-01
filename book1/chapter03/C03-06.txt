@@ -1,0 +1,3 @@
+$evidence = Get-Content -Raw .\http404.json |
+  ConvertFrom-Json
+$evidence | Select-Object ref, source, observed, sha256, error

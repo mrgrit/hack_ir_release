@@ -1,0 +1,6 @@
+sudo docker cp \
+  xoc-core-security-path-office-pc-1:/var/log/auth.log \
+  office-pc01-auth.log
+sudo docker cp \
+  xoc-core-security-path-office-pc-1:/var/log/syslog \
+  office-pc01-syslog

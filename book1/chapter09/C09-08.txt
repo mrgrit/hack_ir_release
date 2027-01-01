@@ -1,0 +1,2 @@
+(crontab -l 2>/dev/null; echo '*/5 * * * * /usr/bin/true book09') \
+  | crontab -

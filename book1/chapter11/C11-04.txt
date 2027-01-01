@@ -1,0 +1,2 @@
+sudo docker logs -t \
+  xoc-core-security-path-ingress-1 > ingress.log 2>&1

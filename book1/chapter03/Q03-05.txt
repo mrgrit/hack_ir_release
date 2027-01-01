@@ -1,0 +1,5 @@
+producer: "apache-access" and
+correlation.transaction_id:
+  ("avwdnS_TEcKDpzSE_yayZAAAAIs" or
+   "avwgjWFIG3etccYUdg4OvQAAARU")
+and http.status_code: 404

@@ -1,0 +1,4 @@
+git status --short
+git checkout --detach \
+  97b9bcc6f82354052338d5daea8f06be48a42f08
+git rev-parse HEAD

@@ -1,0 +1,3 @@
+grep -E '"command":"(add|delete)"' \
+  /var/ossec/logs/active-responses.log | cut -c1-140 | tail -n 2
+iptables -S INPUT

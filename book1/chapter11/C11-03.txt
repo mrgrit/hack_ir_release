@@ -1,0 +1,6 @@
+sudo docker cp \
+  xoc-core-security-path-web-1:/var/log/apache2/access.log \
+  waf-access.log
+sudo docker cp \
+  xoc-core-security-path-web-1:/var/log/apache2/error.log \
+  waf-error.log

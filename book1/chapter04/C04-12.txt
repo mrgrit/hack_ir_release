@@ -1,0 +1,2 @@
+grep -F -A 5 '<decoder name="web-accesslog-ip">' \
+  /var/ossec/ruleset/decoders/0375-web-accesslog_decoders.xml

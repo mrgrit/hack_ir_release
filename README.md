@@ -1,6 +1,10 @@
 # 해킹과침해대응 with Wazuh 독자 공유 파일
 
-교재 독자가 받는 파일을 이 저장소의 [Releases](https://github.com/mrgrit/hack_ir_book1/releases)에 둔다. 저장소에는 코드를 두지 않는다.
+교재 독자가 받는 파일을 이 저장소의 [Releases](https://github.com/mrgrit/hack_ir_book1/releases)에 둔다. 1권의 복사용 명령과 사례 자료는 [book1](book1/)에 있다.
+
+## 1권 예제
+
+[book1](book1/)의 장별 디렉터리에 본문의 명령 블록과 같은 번호의 파일이 있다. 예를 들어 본문의 C02-05는 `book1/chapter02/C02-05.txt`이다.
 
 ## xOC Range Core 릴리스 파일
 

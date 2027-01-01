@@ -1,0 +1,3 @@
+producer: "nftables" and
+network.source.ip: "10.20.30.202" and
+event.action: "drop"

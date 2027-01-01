@@ -1,0 +1,2 @@
+xoc.analysis_route: "raw" and
+data.url: "/assets/xoc-range-logo.png?book02-normal=1"

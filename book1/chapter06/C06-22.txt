@@ -1,0 +1,2 @@
+rm -f ~/book06/w.txt ~/book06/pw.txt
+ls ~/book06

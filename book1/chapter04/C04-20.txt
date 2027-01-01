@@ -1,0 +1,2 @@
+sudo docker logs --tail 20 xoc-core-security-path-siem-1
+sudo xoc siem status

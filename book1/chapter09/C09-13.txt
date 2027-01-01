@@ -1,0 +1,5 @@
+sudo rm /etc/sudoers.d/99-book09
+crontab -r
+sudo rm /usr/bin/book09-tool
+sudo userdel -r book09
+sed -i '/book09/d' ~/.ssh/authorized_keys

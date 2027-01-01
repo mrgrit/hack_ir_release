@@ -1,0 +1,5 @@
+mkdir -p ~/book06
+cd ~/book06
+date -u +%FT%TZ
+curl -s -o /dev/null -w "%{http_code}\n" \
+  https://dvwa.xoc.range/

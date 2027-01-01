@@ -1,0 +1,3 @@
+wc -l /usr/share/dirb/wordlists/common.txt
+printf "config\ndocs\nbook06x\n" > w.txt
+gobuster dir -u https://dvwa.xoc.range -w w.txt -q

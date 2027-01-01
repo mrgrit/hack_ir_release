@@ -1,0 +1,2 @@
+sudo bash install.sh --no-livefire \
+  --public-host 192.168.16.51 --include target-dvwa

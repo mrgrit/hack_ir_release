@@ -1,0 +1,85 @@
+{
+  "_index": "wazuh-alerts-4.x-2026.11.17",
+  "_id": "1a28b230c09473bc57df3232429fb16f762619d2d7116664317e1cb4ed32ff91",
+  "_version": 1,
+  "_score": null,
+  "_source": {
+    "@timestamp": "2026-11-17T09:25:49.597+0000",
+    "agent": {
+      "id": "000",
+      "name": "xoc-manager"
+    },
+    "data": {
+      "id": "404",
+      "protocol": "GET",
+      "srcip": "211.170.162.139",
+      "url": "/book02-not-found"
+    },
+    "decoder": {
+      "name": "web-accesslog"
+    },
+    "full_log": "211.170.162.139 - - [17/Nov/2026:09:25:49 +0000] \"GET /book02-not-found HTTP/1.1\" 404 236 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\" xoc_id=avwdnS_TEcKDpzSE_yayZAAAAIs",
+    "id": "1794907549.4149445",
+    "location": "xoc-native/14f7316f27e3008dbb980797c4e92cd5a1a8c1b427e19ad5aaa475ae941b4403/apache-access",
+    "manager": {
+      "name": "xoc-manager"
+    },
+    "rule": {
+      "description": "Web server 400 error code.",
+      "firedtimes": 32,
+      "gdpr": [
+        "IV_35.7.d"
+      ],
+      "groups": [
+        "web",
+        "accesslog",
+        "attack"
+      ],
+      "id": "31101",
+      "level": 5,
+      "mail": false,
+      "nist_800_53": [
+        "SA.11",
+        "SI.4"
+      ],
+      "pci_dss": [
+        "6.5",
+        "11.4"
+      ],
+      "tsc": [
+        "CC6.6",
+        "CC7.1",
+        "CC8.1",
+        "CC6.1",
+        "CC6.8",
+        "CC7.2",
+        "CC7.3"
+      ]
+    },
+    "timestamp": "2026-11-17T09:25:49.597+0000",
+    "xoc": {
+      "analysis_route": "raw",
+      "event_id": "ed742bd97c98dbefd5f38c32fc0336e5cdcf5ccb070d08159f003c3d6004d06e",
+      "evidence_ref": "xoc-evidence:3cd652dd3977938d30461adf1bd8af68af89a128d00327e9ca233b2a7bf14075",
+      "input_id": "14f7316f27e3008dbb980797c4e92cd5a1a8c1b427e19ad5aaa475ae941b4403",
+      "native_alert_id": "1a28b230c09473bc57df3232429fb16f762619d2d7116664317e1cb4ed32ff91",
+      "producer": "apache-access"
+    }
+  },
+  "fields": {
+    "timestamp": [
+      "2026-11-17T09:25:49.597Z"
+    ],
+    "@timestamp": [
+      "2026-11-17T09:25:49.597Z"
+    ]
+  },
+  "highlight": {
+    "data.url": [
+      "@opensearch-dashboards-highlighted-field@/book02-not-found@/opensearch-dashboards-highlighted-field@"
+    ]
+  },
+  "sort": [
+    1794907549597
+  ]
+}

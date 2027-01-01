@@ -1,0 +1,2 @@
+sudo xoc module add target-dvwa
+sudo xoc platform targets

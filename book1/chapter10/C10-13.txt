@@ -1,0 +1,3 @@
+kill %1
+rm /tmp/b10.sh
+exit

@@ -1,0 +1,25 @@
+
+
+
+
+Starting wazuh-logtest v4.14.10
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: '211.170.162.139 - - [17/Nov/2026:09:25:49 +0000] "GET /book02-not-found HTTP/1.1" 404 236 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36" xoc_id=avwdnS_TEcKDpzSE_yayZAAAAIs'
+
+**Phase 2: Completed decoding.
+	name: 'web-accesslog'
+	id: '404'
+	protocol: 'GET'
+	srcip: '211.170.162.139'
+	url: '/book02-not-found'
+
+**Phase 3: Completed filtering (rules).
+	id: '100410'
+	level: '6'
+	description: 'Book04 monitored path returned 4xx'
+	groups: '['book04']'
+	firedtimes: '1'
+	mail: 'False'
+**Alert to be generated.

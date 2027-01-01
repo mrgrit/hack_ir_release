@@ -1,0 +1,4 @@
+ls -l ~/xoc-range-ca.crt
+sudo cp /etc/xocrange/ca.crt ~/xoc-range-ca.crt
+sudo chmod 644 ~/xoc-range-ca.crt
+sha256sum ~/xoc-range-ca.crt

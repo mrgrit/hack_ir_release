@@ -1,0 +1,1 @@
+grep "Failed password" office-pc01-auth.log | cut -c1-16 | uniq -c

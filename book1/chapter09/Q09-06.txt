@@ -1,0 +1,2 @@
+agent.name: "office-pc01" and
+syscheck.path: "/var/log/book09.log"

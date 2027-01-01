@@ -1,0 +1,2 @@
+grep -F -- "/vulnerabilities/xss_r/?name=" \
+  /var/log/apache2/access.log | tail -n 3

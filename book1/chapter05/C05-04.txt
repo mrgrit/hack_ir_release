@@ -1,0 +1,2 @@
+grep -F -- "/vulnerabilities/sqli/?id=1%27" \
+  /var/log/apache2/access.log | tail -n 2

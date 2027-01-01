@@ -1,0 +1,2 @@
+sudo ls -t /var/log/xocrange/ | head -n 3
+sudo sh -c 'tail -n 30 "$(ls -t /var/log/xocrange/install-*.log | head -n 1)"'

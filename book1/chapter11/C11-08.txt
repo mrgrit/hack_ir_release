@@ -1,0 +1,3 @@
+cd ~/evidence11
+grep -c "Failed password" office-pc01-auth.log
+grep "Accepted" office-pc01-auth.log | cut -c1-26,46-130

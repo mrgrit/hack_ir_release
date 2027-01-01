@@ -1,0 +1,2 @@
+sudo xoc module list
+sudo xoc platform targets

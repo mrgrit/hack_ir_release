@@ -1,0 +1,5 @@
+ls /etc/sudoers.d/ /usr/bin/book09-tool
+crontab -l
+id book09
+grep -c book09 ~/.ssh/authorized_keys
+exit

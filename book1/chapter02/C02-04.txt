@@ -1,0 +1,3 @@
+id -un
+ls -ld /var/log/apache2
+ls -l /var/log/apache2/access.log

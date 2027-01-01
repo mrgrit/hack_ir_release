@@ -1,0 +1,1 @@
+agent.name: "office-pc01" and rule.id: (5901 or 5902 or 5402)

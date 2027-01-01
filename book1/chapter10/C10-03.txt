@@ -1,0 +1,3 @@
+cd /tmp
+echo 'echo book10' > b10.sh
+python3 -m http.server 8000

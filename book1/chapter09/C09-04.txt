@@ -1,0 +1,4 @@
+mkdir -p ~/book09
+cd ~/book09
+ssh-keygen -t ed25519 -N "" -C book09 -f k
+ssh-keygen -lf k.pub

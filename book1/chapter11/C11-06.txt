@@ -1,0 +1,3 @@
+mkdir $HOME\evidence11
+cd $HOME\evidence11
+scp "ccc@192.168.16.51:evidence11/*" .

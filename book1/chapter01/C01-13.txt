@@ -1,0 +1,2 @@
+sudo xoc platform credentials
+sudo xoc siem credentials

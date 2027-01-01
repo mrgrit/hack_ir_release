@@ -1,0 +1,3 @@
+sudo userdel -r book08
+id book08
+exit

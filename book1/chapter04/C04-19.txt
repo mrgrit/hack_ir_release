@@ -1,0 +1,1 @@
+sudo docker restart xoc-core-security-path-siem-1

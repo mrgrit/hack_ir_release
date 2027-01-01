@@ -1,0 +1,4 @@
+X=$(grep -F "config.inc.php.bak" /var/log/apache2/access.log \
+  | tail -n 1 | grep -o "xoc_id=[^ ]*" | cut -d= -f2)
+grep -F -- "$X" /var/log/apache2/error.log \
+  | grep -o '\[id "[0-9]*"\] \[msg "[^"]*"\|\[data "[^"]*"'

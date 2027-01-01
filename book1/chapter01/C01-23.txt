@@ -1,0 +1,3 @@
+dpkg-query -W -f='${Package} ${Version} ${Status}\n' \
+  curl nmap sqlmap hydra gobuster dirb nikto \
+  netcat-openbsd jq

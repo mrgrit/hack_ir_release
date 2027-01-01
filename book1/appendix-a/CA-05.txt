@@ -1,0 +1,3 @@
+sudo cp /etc/netplan/00-installer-config.yaml ~/netplan.bak
+sudo nano /etc/netplan/00-installer-config.yaml
+sudo netplan try

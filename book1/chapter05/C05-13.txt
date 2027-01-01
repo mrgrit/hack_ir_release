@@ -1,0 +1,3 @@
+curl -s $C -o login.html \
+  https://dvwa.xoc.range/login.php
+grep -o "user_token' value='[0-9a-f]*'" login.html

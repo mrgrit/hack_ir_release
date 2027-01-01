@@ -1,0 +1,2 @@
+sudo useradd -m book09
+sudo usermod -aG sudo book09

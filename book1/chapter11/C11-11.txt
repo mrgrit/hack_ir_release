@@ -1,0 +1,1 @@
+grep "COMMAND=" office-pc01-auth.log | cut -c1-19,94-

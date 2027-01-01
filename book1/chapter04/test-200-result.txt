@@ -1,0 +1,24 @@
+
+
+
+
+Starting wazuh-logtest v4.14.10
+Type one log per line
+
+**Phase 1: Completed pre-decoding.
+	full event: '211.170.162.139 - - [17/Nov/2026:09:38:21 +0000] "GET /assets/xoc-range-logo.png?book02-normal=1 HTTP/1.1" 200 819572 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36" xoc_id=avwgjWFIG3etccYUdg4OvQAAARU'
+
+**Phase 2: Completed decoding.
+	name: 'web-accesslog'
+	id: '200'
+	protocol: 'GET'
+	srcip: '211.170.162.139'
+	url: '/assets/xoc-range-logo.png?book02-normal=1'
+
+**Phase 3: Completed filtering (rules).
+	id: '31100'
+	level: '0'
+	description: 'Access log messages grouped.'
+	groups: '['web', 'accesslog']'
+	firedtimes: '1'
+	mail: 'False'

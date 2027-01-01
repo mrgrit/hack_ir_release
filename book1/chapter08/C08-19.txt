@@ -1,0 +1,3 @@
+sudo cat /etc/sudoers.d/90-xoc-office
+grep -r "PermitRootLogin\|PasswordAuthentication" \
+  /etc/ssh/sshd_config.d/

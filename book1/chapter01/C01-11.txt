@@ -1,0 +1,4 @@
+Test-Path .\xoc-range-ca.crt
+scp ccc@192.168.16.51:/home/ccc/xoc-range-ca.crt `
+  .\xoc-range-ca.crt
+Get-FileHash .\xoc-range-ca.crt -Algorithm SHA256

@@ -1,0 +1,4 @@
+curl -s -o /dev/null -w "%{http_code} %{content_type}\n" \
+  https://dvwa.xoc.range/config/config.inc.php.dist
+curl -s https://dvwa.xoc.range/config/config.inc.php.dist \
+  | grep -n "db_"

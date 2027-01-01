@@ -1,0 +1,5 @@
+cd ~
+ls -ld xocrange
+git clone https://github.com/mrgrit/xocrange.git
+cd xocrange
+pwd

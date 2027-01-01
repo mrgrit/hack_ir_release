@@ -1,0 +1,5 @@
+date --iso-8601=seconds
+ls -l ~/xoc-range-ca.crt
+scp ccc@192.168.16.51:/home/ccc/xoc-range-ca.crt \
+  ~/xoc-range-ca.crt
+sha256sum ~/xoc-range-ca.crt

@@ -1,0 +1,2 @@
+bash install.sh --dry-run --no-livefire \
+  --public-host 192.168.16.51 --include target-dvwa

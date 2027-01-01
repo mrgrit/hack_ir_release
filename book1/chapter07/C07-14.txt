@@ -1,0 +1,1 @@
+timeout 60 nc -l 1389

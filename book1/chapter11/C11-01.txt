@@ -1,0 +1,3 @@
+mkdir -p ~/evidence11
+cd ~/evidence11
+date -u +%FT%TZ

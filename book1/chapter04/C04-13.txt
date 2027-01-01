@@ -1,0 +1,4 @@
+grep -F -A 3 '<rule id="31100"' \
+  /var/ossec/ruleset/rules/0245-web_rules.xml
+grep -F -A 5 '<rule id="31101"' \
+  /var/ossec/ruleset/rules/0245-web_rules.xml

@@ -1,0 +1,67 @@
+{
+  "_index": "xoc-events-2026.11.17",
+  "_id": "483923e8f3ef29ee87551659381e483dd0a7b7c8aa5c4b2694e130ed091be50d",
+  "_version": 1,
+  "_score": null,
+  "_source": {
+    "correlation": {
+      "transaction_id": "avwgjWFIG3etccYUdg4OvQAAARU"
+    },
+    "event": {
+      "action": "http-request",
+      "category": "web",
+      "outcome": "success",
+      "severity": 0,
+      "type": "access"
+    },
+    "event_id": "483923e8f3ef29ee87551659381e483dd0a7b7c8aa5c4b2694e130ed091be50d",
+    "evidence": {
+      "ref": "xoc-evidence:c8dafe0e9f218356b130df11ccada181f925a24fe2ad5e201556804771b4e096",
+      "sha256": "f3fc6e839b0fcef929cf7f283417d2b8b5af8e9ebfa62e0592ea22527e304d74"
+    },
+    "http": {
+      "bytes": 819572,
+      "method": "GET",
+      "status_code": 200
+    },
+    "network": {
+      "source": {
+        "ip": "211.170.162.139"
+      }
+    },
+    "observed_at": "2026-11-17T09:38:25.256869Z",
+    "producer": "apache-access",
+    "range_id": "rc-core",
+    "schema_version": "xoc.event/0.2.0",
+    "source_id": "web-access",
+    "tenant_id": "inst-dev",
+    "time_basis": "source",
+    "timestamp": "2026-11-17T09:38:21Z",
+    "wazuh": {
+      "confirmed_at": "2026-11-17T09:38:30.990474Z",
+      "rule_id": "110007"
+    }
+  },
+  "fields": {
+    "observed_at": [
+      "2026-11-17T09:38:25.256Z"
+    ],
+    "wazuh.confirmed_at": [
+      "2026-11-17T09:38:30.990Z"
+    ],
+    "timestamp": [
+      "2026-11-17T09:38:21.000Z"
+    ]
+  },
+  "highlight": {
+    "correlation.transaction_id": [
+      "@opensearch-dashboards-highlighted-field@avwgjWFIG3etccYUdg4OvQAAARU@/opensearch-dashboards-highlighted-field@"
+    ],
+    "producer": [
+      "@opensearch-dashboards-highlighted-field@apache-access@/opensearch-dashboards-highlighted-field@"
+    ]
+  },
+  "sort": [
+    1794908301000
+  ]
+}

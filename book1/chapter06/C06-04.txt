@@ -1,0 +1,3 @@
+cd /var/www/html/config
+diff config.inc.php.dist config.inc.php
+exit

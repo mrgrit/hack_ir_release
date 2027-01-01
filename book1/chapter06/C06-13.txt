@@ -1,0 +1,6 @@
+L=$(head -c 2048 /dev/zero | tr "\0" A)
+curl -s -o /dev/null -w "%{http_code}\n" \
+  "https://dvwa.xoc.range/login.php?q=$L"
+L=$(head -c 9000 /dev/zero | tr "\0" A)
+curl -s -o /dev/null -w "%{http_code}\n" \
+  "https://dvwa.xoc.range/login.php?q=$L"

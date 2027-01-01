@@ -1,0 +1,3 @@
+rule.id: "111201" and
+data.sysmon_linux.eventdata.CurrentDirectory:
+  "/var/www/html/vulnerabilities/exec"
