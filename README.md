@@ -1,6 +1,6 @@
 # 해킹과침해대응 with Wazuh 독자 공유 파일
 
-교재 독자가 받는 파일을 이 저장소의 [Releases](https://github.com/mrgrit/hack_ir_book1/releases)에 둔다. 1권의 복사용 명령과 사례 자료는 [book1](book1/)에 있다.
+교재 독자가 받는 파일을 이 저장소의 [Releases](https://github.com/mrgrit/hack_ir_release/releases)에 둔다. 1권의 복사용 명령과 사례 자료는 [book1](book1/)에 있다.
 
 ## 1권 예제
 
@@ -18,7 +18,7 @@
 ```bash
 mkdir -p ~/xoc-release && cd ~/xoc-release
 V=xocrange-core-20261205-6625b74
-U=https://github.com/mrgrit/hack_ir_book1/releases/download/core-20261205-6625b74
+U=https://github.com/mrgrit/hack_ir_release/releases/download/core-20261205-6625b74
 curl -fLO "$U/$V.tar.gz"
 curl -fLO "$U/$V.tar.gz.sha256"
 sha256sum -c "$V.tar.gz.sha256"
